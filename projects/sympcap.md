@@ -1,16 +1,17 @@
 ---
 layout: page
-title: "SympCap: Parameter-Efficient Crop Disease Image Captioning with Symptom-Aware Domain Knowledge"
+title: "SympCap: Parameter-efficient crop disease image captioning with symptom-aware domain knowledge"
 description: "Symptom-aware crop disease image captioning with parameter-efficient adaptation."
 ---
 
-# SympCap: Parameter-Efficient Crop Disease Image Captioning with Symptom-Aware Domain Knowledge
+# SympCap: Parameter-efficient crop disease image captioning with symptom-aware domain knowledge
 
 <div class="project-meta">
   <strong>Xuechen Li</strong>, Lang Qiao, Junxiong Zhou, Ce Yang*<br>
-  Computers and Electronics in Agriculture, 2026.<br>
-  <small>Proofing</small>
+  Computers and Electronics in Agriculture, 2026.
 </div>
+
+[Paper](https://www.sciencedirect.com/science/article/pii/S0168169926013542)
 
 <figure class="project-figure">
   <a href="{{ '/assets/img/SympCap.png' | relative_url }}"><img src="{{ '/assets/img/SympCap.png' | relative_url }}" alt="SympCap overview"></a>
