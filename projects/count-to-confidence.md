@@ -1,5 +1,6 @@
 ---
 layout: page
+published: false
 title: "Count-to-Confidence: Active View Planning with a Calibrated Fruit-Count Stopping Rule"
 description: "Active view planning and bounded-window stopping with calibrated fruit-count intervals."
 ---

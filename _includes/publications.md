@@ -1,18 +1,18 @@
 <h2 id="publications" style="margin: 2px 0px -15px;">First Author Publications</h2>
 
 <div class="publications">
-{% assign pub_sections = site.data.publications %}
+{% assign visible_first_author = site.data.publications.first_author | where_exp: 'entry', 'entry.hidden != true' %}
 
-{% if pub_sections.first_author %}
+{% if visible_first_author.size > 0 %}
 {% assign publication_statuses = 'published,in_progress' | split: ',' %}
 <div class="publication-tabs" role="tablist" aria-label="Publication status" hidden>
 {% for status in publication_statuses %}
-{% assign entries = pub_sections.first_author | where: 'status', status %}
+{% assign entries = visible_first_author | where: 'status', status %}
 <button type="button" class="publication-tab" id="tab-{{ status }}" role="tab" aria-controls="panel-{{ status }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" tabindex="{% if forloop.first %}0{% else %}-1{% endif %}">{% if status == 'published' %}Published{% else %}Under Review{% endif %} <span class="publication-count">{{ entries.size }}</span></button>
 {% endfor %}
 </div>
 {% for status in publication_statuses %}
-{% assign entries = pub_sections.first_author | where: 'status', status %}
+{% assign entries = visible_first_author | where: 'status', status %}
 <div class="publication-panel" id="panel-{{ status }}" role="tabpanel" aria-labelledby="tab-{{ status }}" tabindex="0">
 <h3 class="publication-panel-heading">{% if status == 'published' %}Published{% else %}Under Review{% endif %}</h3>
 <ol class="bibliography">

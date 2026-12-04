@@ -112,6 +112,7 @@ first_author:
     image: ./assets/img/CountToConfidence.png
     image_fit: contain
     status: in_progress
+    hidden: true
 
   - title: "When Foresight Pays: Robust Belief-Space Planning and Fixed-Scan Decisions in Crop Monitoring"
     authors: <strong>Xuechen Li</strong>, Ce Yang
@@ -122,6 +123,7 @@ first_author:
     image: ./assets/img/WhenForesightPays.png
     image_fit: contain
     status: in_progress
+    hidden: true
 
   - title: "HarvestSpeak: Language-Conditioned Selective-Harvest Sequencing with Occlusion Reveals and Protected Objects"
     authors: <strong>Xuechen Li</strong>, Ce Yang
@@ -132,6 +134,7 @@ first_author:
     image: ./assets/img/HarvestSpeak.png
     image_fit: contain
     status: in_progress
+    hidden: true
 
   - title: "Pest-MoE: A Mixture-of-Experts Framework for Stage-Aware Multimodal Few-Shot Pest Recognition"
     authors: <strong>Xuechen Li</strong>, Lang Qiao, Vera Krischik, Ce Yang*

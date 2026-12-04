@@ -1,5 +1,6 @@
 ---
 layout: page
+published: false
 title: "HarvestSpeak: Language-Conditioned Selective-Harvest Sequencing with Occlusion Reveals and Protected Objects"
 description: "Language-conditioned selective-harvest planning with dynamic clearing, reveal look-ahead, and protection constraints."
 ---

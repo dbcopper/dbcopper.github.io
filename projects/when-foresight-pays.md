@@ -1,5 +1,6 @@
 ---
 layout: page
+published: false
 title: "When Foresight Pays: Robust Belief-Space Planning and Fixed-Scan Decisions in Crop Monitoring"
 description: "Belief-space crop monitoring with budgeted daily routes and a separate fixed-scan harvest decision layer."
 ---
