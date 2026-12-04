@@ -9,6 +9,8 @@ I am a Ph.D. candidate in Agricultural Engineering at the University of Minnesot
 - **Remote Sensing and Geospatial Mapping.** I use aerial imagery to map field damage and anomalies, and I evaluate 3D crop reconstructions against field measurements. [Winter Damage](https://dbcopper.github.io/projects/winter-damage.html) · [AgriFusion](https://dbcopper.github.io/projects/agrifusion.html) · [UAV3DCrop](https://dbcopper.github.io/projects/uav3dcrop.html)
 - **LLMs and Agentic AI.** I study multilingual vision-language models for remote sensing and develop agents that help scientists run and review measurements. [One Domain, Many Tongues](https://dbcopper.github.io/projects/modl.html) · [PhenoAgent](https://phenoagent-showcase.pages.dev/) (ongoing)
 
+I previously interned at Ant Group, where I trained reward models for text-to-image generation from human preferences. I hold a master’s degree in Electronic Information and a bachelor’s degree in Mechanical Engineering.
+
 <!--
 ## Education
 
