@@ -4,6 +4,9 @@
 
 .publications ol.bibliography li .author strong {
   color: #30332d;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
 }
 
 html[data-theme="dark"] .publications ol.bibliography li .author {
