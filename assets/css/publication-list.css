@@ -17,6 +17,10 @@ html[data-theme="dark"] .publications ol.bibliography li .author strong {
   color: #eeeeeb;
 }
 
+.publications ol.bibliography li .abbr .impact-factor-badge {
+  background-color: #b42318;
+}
+
 .publications .periodical .publication-metric {
   display: inline-block;
   margin-left: 0.35em;

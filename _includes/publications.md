@@ -29,6 +29,10 @@
 {% endif %}
 <ol class="bibliography" id="bibliography-{{ status }}">
 {% for link in entries %}
+{% assign badge_label = link.impact_factor %}
+{% if link.conference_rank == 'CCF A' %}
+  {% assign badge_label = link.conference_rank %}
+{% endif %}
 <li{% if status == 'published' %} data-research-direction="{{ link.research_direction | escape }}"{% endif %}>
 <div class="pub-row">
   {% if link.image %}
@@ -38,8 +42,8 @@
       {% if link.conference_short %}
       <abbr class="badge pub-venue-badge">{{ link.conference_short }}</abbr>
       {% endif %}
-      {% if link.impact_factor %}
-      <span class="badge impact-factor-badge">{{ link.impact_factor }}</span>
+      {% if badge_label %}
+      <span class="badge impact-factor-badge">{{ badge_label | escape }}</span>
       {% endif %}
     </div>
   </div>
@@ -50,10 +54,10 @@
       <div class="author">{{ link.authors }}</div>
       <div class="periodical"><em>{{ link.conference }}</em>
       {% if status == 'published' %}
-        {% if link.conference_rank %}
-        <strong class="publication-metric">{{ link.conference_rank | escape }}</strong>
-        {% elsif link.impact_factor contains 'IF ' %}
-        <strong class="publication-metric" title="2025 Journal Impact Factor">{{ link.impact_factor | escape }}</strong>
+        {% if badge_label == 'CCF A' %}
+        <strong class="publication-metric">{{ badge_label }}</strong>
+        {% elsif badge_label contains 'IF ' %}
+        <strong class="publication-metric" title="2025 Journal Impact Factor">{{ badge_label | escape }}</strong>
         {% endif %}
       {% endif %}
       </div>
