@@ -14,6 +14,18 @@ html[data-theme="dark"] .publications ol.bibliography li .author strong {
   color: #eeeeeb;
 }
 
+.publications .periodical .publication-metric {
+  display: inline-block;
+  margin-left: 0.35em;
+  color: #b42318;
+  font-weight: 700;
+  font-style: normal;
+}
+
+html[data-theme="dark"] .publications .periodical .publication-metric {
+  color: #ff8a80;
+}
+
 .publications ol.bibliography li .links {
   display: flex;
   flex-wrap: wrap;

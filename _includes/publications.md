@@ -49,6 +49,13 @@
       <div class="title">{% if title_url %}<a href="{{ title_url }}">{{ link.title }}</a>{% else %}{{ link.title }}{% endif %}</div>
       <div class="author">{{ link.authors }}</div>
       <div class="periodical"><em>{{ link.conference }}</em>
+      {% if status == 'published' %}
+        {% if link.conference_rank %}
+        <strong class="publication-metric">{{ link.conference_rank | escape }}</strong>
+        {% elsif link.impact_factor contains 'IF ' %}
+        <strong class="publication-metric" title="2025 Journal Impact Factor">{{ link.impact_factor | escape }}</strong>
+        {% endif %}
+      {% endif %}
       </div>
     {% if link.pdf or link.code or link.bibtex or link.notes or link.others %}
     <div class="links">

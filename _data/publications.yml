@@ -39,6 +39,7 @@ first_author:
     authors: <strong>Xuechen Li<sup>&dagger;,*</sup></strong>, Xueliang Li<sup>&dagger;</sup>
     conference_short: EACL
     impact_factor: "Conference"
+    conference_rank: "ICORE A (main conference)"
     conference: Findings of EACL, 2027.
     pdf: https://arxiv.org/abs/2609.26097
     page: ./projects/modl.html
@@ -76,6 +77,7 @@ first_author:
     authors: Junxiong Zhou<sup>&dagger;,*</sup>, <strong>Xuechen Li<sup>&dagger;</sup></strong>, Chonghao Qiu<sup>&dagger;</sup>, Lang Qiao, Xiaowei Jia, Qi Yang, Chishan Zhang, Leikun Yin, Nanshan You, Vipin Kumar, David Mulla, Ce Yang, Zhenong Jin<sup>*</sup>, Licheng Liu<sup>*</sup>
     conference_short: KDD
     impact_factor: "Conference"
+    conference_rank: "CCF-A"
     conference: KDD 2027 Datasets and Benchmarks, 2027.
     pdf: https://arxiv.org/abs/2608.06404
     page: ./projects/uav3dcrop.html
