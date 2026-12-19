@@ -1,3 +1,14 @@
+research_directions:
+  - id: crop-health
+    label: Crop Health Phenotyping
+    short_label: Crop Health
+  - id: remote-sensing
+    label: Remote Sensing and Geospatial Mapping
+    short_label: Remote Sensing
+  - id: llm-agentic-ai
+    label: LLMs and Agentic AI
+    short_label: LLMs & Agentic AI
+
 first_author:
 
   - title: "SympCap: Parameter-efficient crop disease image captioning with symptom-aware domain knowledge"
@@ -11,6 +22,7 @@ first_author:
     bibtex:
     image: ./assets/img/SympCap.png
     status: published
+    research_direction: crop-health
 
   - title: "AgriJev: Efficient Agricultural Candidate Scoring with Multi-Scale Adapted Models"
     authors: <strong>Xuechen Li</strong>, Xueliang Li
@@ -34,6 +46,7 @@ first_author:
     bibtex: 
     image: ./assets/img/MODL.png
     status: published
+    research_direction: llm-agentic-ai
 
   - title: "GeoArbiter: Verifiability-Guided Grounding for Remote-Sensing Multimodal LLMs"
     authors: <strong>Xuechen Li</strong>, Xueliang Li
@@ -70,6 +83,7 @@ first_author:
     bibtex: 
     image: ./assets/img/UAV3DCrop.png
     status: published
+    research_direction: remote-sensing
 
   - title: "IPM-Bench: A Multi-task Benchmark for Evaluating Large Language Models in Integrated Pest Management"
     authors: <strong>Xuechen Li</strong>, Huixue Zhou, Junxiong Zhou, Lang Qiao, Ce Yang*
@@ -147,6 +161,7 @@ first_author:
     bibtex: 
     image: ./assets/img/Pest-MoE.png
     status: published
+    research_direction: crop-health
     notes: 
     
   - title: Winter damage diagnostic modeling based on synthetic vegetation indices from UAV-based multispectral imaging
@@ -160,6 +175,7 @@ first_author:
     bibtex: 
     image: ./assets/img/winterturf.png
     status: published
+    research_direction: remote-sensing
     notes: 
 
   - title: "AgriFusion: Multiscale RGB–NIR Fusion for Semantic Segmentation in Airborne Agricultural Imagery"
@@ -173,6 +189,7 @@ first_author:
     bibtex: 
     image: ./assets/img/mdpi.png
     status: published
+    research_direction: remote-sensing
     notes: 
 
   - title: "SugarcaneGAN: A novel dataset generating approach for sugarcane leaf diseases based on lightweight hybrid CNN-Transformer network"
@@ -186,6 +203,7 @@ first_author:
     bibtex: 
     image: ./assets/img/sugarcanegan.jpg
     status: published
+    research_direction: crop-health
     notes: 
  
   - title:  "SLViT: Shuffle-convolution-based lightweight Vision transformer for effective diagnosis of sugarcane leaf diseases"
@@ -199,4 +217,5 @@ first_author:
     bibtex: 
     image: ./assets/img/slvit.png
     status: published
+    research_direction: crop-health
     notes: 

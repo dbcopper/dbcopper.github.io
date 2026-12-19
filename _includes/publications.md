@@ -15,9 +15,21 @@
 {% assign entries = visible_first_author | where: 'status', status %}
 <div class="publication-panel" id="panel-{{ status }}" role="tabpanel" aria-labelledby="tab-{{ status }}" tabindex="0">
 <h3 class="publication-panel-heading">{% if status == 'published' %}Published{% else %}Under Review{% endif %}</h3>
-<ol class="bibliography">
+{% if status == 'published' %}
+<div class="publication-directions" role="group" aria-label="Research direction" hidden>
+  <button type="button" class="publication-direction" data-direction="all" data-label="All published papers" aria-pressed="true" aria-controls="bibliography-published">All <span class="publication-count">{{ entries.size }}</span></button>
+  {% for direction in site.data.publications.research_directions %}
+  {% assign direction_entries = entries | where: 'research_direction', direction.id %}
+  <button type="button" class="publication-direction" data-direction="{{ direction.id }}" data-label="{{ direction.label | escape }}" aria-label="{{ direction.label | escape }} ({{ direction_entries.size }})" aria-pressed="false" aria-controls="bibliography-published">{{ direction.short_label | escape }} <span class="publication-count">{{ direction_entries.size }}</span></button>
+  {% endfor %}
+</div>
+<h3 class="publication-direction-heading" hidden></h3>
+<p class="publication-filter-status" role="status"></p>
+<p class="publication-empty" hidden>No published papers in this research direction yet.</p>
+{% endif %}
+<ol class="bibliography" id="bibliography-{{ status }}">
 {% for link in entries %}
-<li>
+<li{% if status == 'published' %} data-research-direction="{{ link.research_direction | escape }}"{% endif %}>
 <div class="pub-row">
   {% if link.image %}
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
