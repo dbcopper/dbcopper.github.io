@@ -52,15 +52,7 @@
       {% assign title_url = link.page %}
       <div class="title">{% if title_url %}<a href="{{ title_url }}">{{ link.title }}</a>{% else %}{{ link.title }}{% endif %}</div>
       <div class="author">{{ link.authors }}</div>
-      <div class="periodical"><em>{{ link.conference }}</em>
-      {% if status == 'published' %}
-        {% if badge_label == 'CCF A' %}
-        <strong class="publication-metric">{{ badge_label }}</strong>
-        {% elsif badge_label contains 'IF ' %}
-        <strong class="publication-metric" title="2025 Journal Impact Factor">{{ badge_label | escape }}</strong>
-        {% endif %}
-      {% endif %}
-      </div>
+      <div class="periodical"><em>{{ link.conference }}</em></div>
     {% if link.pdf or link.code or link.bibtex or link.notes or link.others %}
     <div class="links">
       {% if link.pdf %}
